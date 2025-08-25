@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matemática Divertida - 5º Ano</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Comic Sans MS', 'Chalkboard SE', sans-serif;
+        }
+        
+        body {
+            background-color: #f0f9ff;
+            color: #2c3e50;
+            line-height: 1.6;
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        header {
+            text-align: center;
+            padding: 20px;
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            border-radius: 15px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        
+        h1 {
+            color: white;
+            font-size: 2.5rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+        
+        .intro {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 1.2rem;
+        }
+        
+        .topics-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+        
+        .topic {
+            background-color: white;
+            border-radius: 15px;
+            padding: 20px;
+            width: 100%;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+            border: 2px solid #4facfe;
+        }
+        
+        .topic:hover {
+            transform: translateY(-5px);
+        }
+        
+        .topic h2 {
+            color: #3498db;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .topic h2 span {
+            margin-right: 10px;
+            font-size: 1.8rem;
+        }
+        
+        .info-section {
+            margin-bottom: 15px;
+        }
+        
+        .info-section h3 {
+            color: #2c3e50;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .info-section h3 span {
+            margin-right: 8px;
+        }
+        
+        .visual-aid {
+            background-color: #e8f4fc;
+            padding: 15px;
+            border-radius: 10px;
+            margin: 15px 0;
+            text-align: center;
+        }
+        
+        .interactive-area {
+            background-color: #e8f4fc;
+            padding: 15px;
+            border-radius: 10px;
+            margin: 15px 0;
+            text-align: center;
+        }
+        
+        button {
+            background-color: #3498db;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 1rem;
+            margin: 5px;
+            transition: background-color 0.3s;
+        }
+        
+        button:hover {
+            background-color: #2980b9;
+        }
+        
+        input {
+            padding: 8px;
+            border: 2px solid #3498db;
+            border-radius: 8px;
+            margin: 5px;
+            width: 80px;
+        }
+        
+        .fraction {
+            display: inline-block;
+            text-align: center;
+            margin: 0 10px;
+        }
+        
+        .numerator, .denominator {
+            padding: 5px;
+        }
+        
+        .fraction-line {
+            border-top: 2px solid #3498db;
+            display: block;
+            margin: 2px 0;
+        }
+        
+        .shape {
+            display: inline-block;
+            margin: 10px;
+        }
+        
+        .square {
+            width: 80px;
+            height: 80px;
+            background-color: #4facfe;
+        }
+        
+        .rectangle {
+            width: 120px;
+            height: 80px;
+            background-color: #00f2fe;
+        }
+        
+        .triangle {
+            width: 0;
+            height: 0;
+            border-left: 50px solid transparent;
+            border-right: 50px solid transparent;
+            border-bottom: 80px solid #3498db;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            padding: 20px;
+            background-color: #2c3e50;
+            color: white;
+            border-radius: 15px;
+        }
+        
+        @media (min-width: 768px) {
+            .topic {
+                width: 45%;
+            }
+        }
+        
+        @media (min-width: 1024px) {
+            .topic {
+                width: 30%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Matemática Divertida - 5º Ano</h1>
+    </header>
+    
+    <div class="intro">
+        <p>Explore os conceitos matemáticos de forma interativa e visual!</p>
+    </div>
+    
+    <div class="topics-container">
+        <!-- Números Naturais -->
+        <div class="topic">
+            <h2><span>🔢</span> Números Naturais</h2>
+            <div class="info-section">
+                <h3><span>❓</span> O que é?</h3>
+                <p>São os números que usamos para contar (0, 1, 2, 3, 4, 5...).</p>
+            </div>
+            <div class="info-section">
+                <h3><span>🎯</span> Para que serve?</h3>
+                <p>Para contar, ordenar e codificar informações.</p>
+            </div>
+            <div class="info-section">
+                <h3><span>🏠</span> Aplicação no cotidiano</h3>
+                <p>Ver preços, entender a população de uma cidade, ler números de páginas.</p>
+            </div>
+            <div class="visual-aid">
+                <h3>Números em sequência:</h3>
+                <p>100 → 1.000 → 10.000 → 100.000 → 1.000.000</p>
+            </div>
+            <div class="interactive-area">
+                <h3>Qual número é maior?</h3>
+                <p>12.345 ou 12.354?</p>
+                <button onclick="alert('12.354 é maior!')">Ver resposta</button>
+            </div>
+        </div>
+        
+        <!-- Multiplicação e Divisão -->
+        <div class="topic">
+            <h2><span>✖️➗</span> Multiplicação e Divisão</h2>
+            <div class="info-section">
+                <h3><span>❓</span> O que é?</h3>
+                <p>Operações para calcular total de grupos (multiplicação) ou repartir em partes iguais (divisão).</p>
+            </div>
+            <div class="info-section">
+                <h3><span>🎯</span> Para que serve?</h3>
+                <p>Para resolver problemas do dia a dia que envolvem agrupar ou repartir quantidades.</p>
+            </div>
+            <div class="info-section">
+                <h3><span>🏠</span> Aplicação no cotidiano</h3>
+                <p>Calcular o total de objetos em várias caixas, dividir uma pizza em pedaços iguais.</p>
+            </div>
+            <div class="visual-aid">
+                <h3>Multiplicação como soma repetida:</h3>
+                <p>4 × 3 = 4 + 4 + 4 = 12</p>
+            </div>
+            <div class="interactive-area">
+                <h3>Prática de divisão:</h3>
+                <p>12 balas para 3 amigos. Quantas para cada?</p>
+                <button onclick="alert('Cada amigo recebe 4 balas!')">Ver resposta</button>
+            </div>
+        </div>
+        
+        <!-- Frações -->
+        <div class="topic">
+            <h2><span>🍕</span> Frações</h2>
+            <div class="info-section">
+                <h3><span>❓</span> O que é?</h3>
+                <p>Partes iguais de um todo.</p>
+            </div>
+            <div class="info-section">
+                <h3><span>🎯</span> Para que serve?</h3>
+                <p>Representar quantidades não inteiras, partes de um objeto ou conjunto.</p>
+            </div>
+            <div class="info-section">
+                <h3><span>🏠</span> Aplicação no cotidiano</h3>
+                <p>Dividir uma pizza, medir ingredientes em receitas, entender promoções.</p>
+            </div>
+            <div class="visual-aid">
+                <h3>Representação visual:</h3>
+                <div class="fraction">
+                    <div class="numerator">1</div>
+                    <div class="fraction-line"></div>
+                    <div class="denominator">2</div>
+                </div>
+                <div class="fraction">
+                    <div class="numerator">2</div>
+                    <div class="fraction-line"></div>
+                    <div class="denominator">4</div>
+                </div>
+                <div class="fraction">
+                    <div class="numerator">3</div>
+                    <div class="fraction-line"></div>
+                    <div class="denominator">6</div>
+                </div>
+                <p>Frações equivalentes: 1/2 = 2/4 = 3/6</p>
+            </div>
+            <div class="interactive-area">
+                <h3>Simplifique a fração:</h3>
+                <p>4/8 = ?</p>
+                <button onclick="alert('4/8 = 1/2')">Ver resposta</button>
+            </div>
+        </div>
+        
+        <!-- Números Decimais -->
+        <div class="topic">
+            <h2><span>🔍</span> Números Decimais</h2>
+            <div class="info-section">
+                <h3><span>❓</span> O que é?</h3>
+                <p>Números que representam partes de um inteiro, usando vírgula.</p>
+            </div>
+            <div class="info-section">
+                <h3><span>🎯</span> Para que serve?</h3>
+                <p>Permitir medidas e cálculos mais precisos do que números inteiros.</p>
+            </div>
+            <div class="info-section">
+                <h3><span>🏠</span> Aplicação no cotidiano</h3>
+                <p>Preços (R$ 3,50), medidas (1,75m), peso (2,5kg).</p>
+            </div>
+            <div class="visual-aid">
+                <h3>Valor posicional:</h3>
+                <p>2,35 = 2 unidades + 3 décimos + 5 centésimos</p>
+            </div>
+            <div class="interactive-area">
+                <h3>Qual número é maior?</h3>
+                <p>2,5 ou 2,05?</p>
+                <button onclick="alert('2,5 é maior que 2,05!')">Ver resposta</button>
+            </div>
+        </div>
+        
+        <!-- Perímetro e Área -->
+        <div class="topic">
+            <h2><span>📐</span> Perímetro e Área</h2>
+            <div class="info-section">
+                <h3><span>❓</span> O que é?</h3>
+                <p>Perímetro: soma dos lados. Área: espaço dentro da figura.</p>
+            </div>
+            <div class="info-section">
+                <h3><span>🎯</span> Para que serve?</h3>
+                <p>Calcular quantidade de material necessário para contornar ou preencher superfícies.</p>
+            </div>
+            <div class="info-section">
+                <h3><span>🏠</span> Aplicação no cotidiano</h3>
+                <p>Colocar moldura em quadro, pintar parede, escolher tamanho de tapete.</p>
+            </div>
+            <div class="visual-aid">
+                <h3>Formas geométricas:</h3>
+                <div class="shape">
+                    <div class="square"></div>
+                    <p>Quadrado</p>
+                </div>
+                <div class="shape">
+                    <div class="rectangle"></div>
+                    <p>Retângulo</p>
+                </div>
+                <div class="shape">
+                    <div class="triangle"></div>
+                    <p>Triângulo</p>
+                </div>
+            </div>
+            <div class="interactive-area">
+                <h3>Calcule o perímetro:</h3>
+                <p>Quadrado com lado de 5cm</p>
+                <button onclick="alert('Perímetro = 5 + 5 + 5 + 5 = 20cm')">Ver resposta</button>
+            </div>
+        </div>
+        
+        <!-- Sistema de Medidas -->
+        <div class="topic">
+            <h2><span>📏</span> Sistema de Medidas</h2>
+            <div class="info-section">
+                <h3><span>❓</span> O que é?</h3>
+                <p>Sistemas padronizados para quantificar comprimento, massa e capacidade.</p>
+            </div>
+            <div class="info-section">
+                <h3><span>🎯</span> Para que serve?</h3>
+                <p>Permitir comunicação e comércio precisos com unidades padronizadas.</p>
+            </div>
+            <div class="info-section">
+                <h3><span>🏠</span> Aplicação no cotidiano</h3>
+                <p>Medir altura, comprar alimentos, abastecer o carro com combustível.</p>
+            </div>
+            <div class="visual-aid">
+                <h3>Conversões:</h3>
+                <p>1 metro = 100 centímetros</p>
+                <p>1 quilograma = 1000 gramas</p>
+                <p>1 litro = 1000 mililitros</p>
+            </div>
+            <div class="interactive-area">
+                <h3>Complete:</h3>
+                <p>2 metros = ______ centímetros</p>
+                <button onclick="alert('2 metros = 200 centímetros!')">Ver resposta</button>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <p>Aula Interativa de Matemática - 5º Ano</p>
+        <p>Recursos adaptados para facilitar o aprendizado</p>
+    </footer>
+</body>
+</html>
